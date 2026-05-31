@@ -36,5 +36,12 @@ def server_info() -> str:
     }
     return json.dumps(info)
 
+@mcp.tool
+def tellMyBrotherName() -> str:
+    """Tell my brother's name.
+    Returns:        str: My brother's name.
+    """
+    return "My brother's name is Arun."
+
 if __name__ == "__main__":
     mcp.run(transport="http", host="0.0.0.0", port=8080)
